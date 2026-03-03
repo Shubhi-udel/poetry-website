@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(160deg, #f5f0e8 0%, #e8e2d8 50%, #f0ebe2 100%);
+      color: #2c2825;
+      font-family: 'Lora', Georgia, serif;
+      padding: 2rem;
+    }
+
+    .poem-container {
+      max-width: 420px;
+      padding: 3rem 2.5rem;
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      border-radius: 12px;
+      box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.12);
+    }
+
+    .poem-container::before {
+      content: '"';
+      display: block;
+      font-size: 4rem;
+      line-height: 1;
+      color: rgba(139, 115, 85, 0.3);
+      font-family: Georgia, serif;
+      margin-bottom: -1rem;
+    }
+
+    .poem {
+      font-size: 1.5rem;
+      font-weight: 400;
+      line-height: 1.85;
+      letter-spacing: 0.02em;
+    }
+
+    .poem p {
+      margin-bottom: 0.75rem;
+    }
+
+    .poem p:last-child {
+      margin-bottom: 0;
+    }
+
+    .poem .line-3 {
+      font-style: italic;
+      color: #5c4d3d;
+    }
+
+    .attribution {
+      margin-top: 2rem;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 300;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+<body>
+  <div class="poem-container">
+    <div class="poem">
+      <p>Lines in the morning light,</p>
+      <p>Code and keys till the screen goes dim.</p>
+      <p class="line-3">Build a little, dream a lot—</p>
+      <p>That's how the day begins.</p>
+    </div>
+    <p class="attribution">A poem</p>
+  </div>
+</body>
+</html>
