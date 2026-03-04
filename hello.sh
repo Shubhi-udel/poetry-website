@@ -1,2 +1,4 @@
-#!/bin/sh
-echo "Hello World"
+#!/bin/zsh
+set -euo pipefail
+
+echo "Hello, World!"
